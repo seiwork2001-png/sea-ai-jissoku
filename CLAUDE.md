@@ -37,10 +37,11 @@
 ## 併用の進め方（Muse側の決め事）
 - 相手は Claude Code（聖矢のPCで使う）。2026-12-07に本人が確定。
 - 正本は GitHub リポジトリ（seiwork2001-png/sea-ai-jissoku）の main に置く（2026-12-07に本人が決定）。Muse 側と PC 側のフォルダはどちらも作業コピーとし、作業開始時に pull、変更は commit／push で正本に反映する。企画・台本の内容の決定は従来どおり聖矢と Muse が行い、Claude Code は正本を直接変更せず、提案は別ファイルで出す。
-- Claude Code 側で変更したら、Claude Code が GitHub に commit／push する（ZIPやファイル単体での受け渡しはしない）。あんこは GitHub 上で差分を確認してから正本フォルダへ反映し、履歴を管理する。「どのファイルを変えたか」は commit メッセージに書く。
+- Claude Code 側で変更したら、Claude Code が GitHub に commit／push する（ZIPやファイル単体での受け渡しはしない）。あんこは GitHub 上で差分を確認する（履歴は GitHub の commit 履歴で管理する）。「どのファイルを変えたか」は commit メッセージに書く。
 - PC側のフォルダは git で管理し、GitHub リポジトリ（seiwork2001-png/sea-ai-jissoku）の main と同期する。作業開始時に pull して最新を取り込む。
 - どちらが何を担当するかは聖矢が決める。未定の間は、重複作業を避けるため、着手前に「これはClaudeでやった／やる」と一言共有する。
 - 定期実行（朝・21時のリマインド、水・金・日の知識補填10問スキャン、月曜の論文報告）は Muse 側で動いている。Claude側では二重に実行しない。
 
 ## GitHub運用（2026-12-07 本人指定）
-- GitHubへのcommit／pushはClaude Code側から行う。Museは読み取り中心。
+- GitHubへのcommit／pushは、Claude Code と Muse のどちらから行ってもよい（2026-12-07に本人が決定）。
+- 両方から push するため、push の前に必ず pull して最新を取り込む。競合したら勝手に上書きせず、どちらを残すか聖矢に確認する。
